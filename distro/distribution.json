@@ -37,7 +37,7 @@
               "type": "VersionManifest",
               "artifact": {
                 "size": 3428,
-                "MD5": "404e1ed0b9d5738812d303f0e7e6c439",
+                "MD5": "f29e518c0bcc0f07a6bb68e1e7ea4d50",
                 "url": "files/versions/1.21.11-fabric-0.18.6/1.21.11-fabric-0.18.6.json"
               }
             },
@@ -122,8 +122,8 @@
             "def": true
           },
           "artifact": {
-            "size": 37448983,
-            "MD5": "1ef22ea56e196e834c9db650fc7a87b7",
+            "size": 37452648,
+            "MD5": "4327bd5060aed40413e32eda9774f93f",
             "url": "https://github.com/ekrznf/ekrznf.github.io/releases/download/mods-latest/animetail-0.1.0.jar"
           }
         },
