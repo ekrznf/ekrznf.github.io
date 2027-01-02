@@ -7,7 +7,7 @@
       "name": "차원 대균열",
       "description": "애니 캐릭터 꼬리잡기 · 차원 대균열",
       "address": "ekrznf.kro.kr:25565",
-      "version": "2027.01.01",
+      "version": "2027.01.02",
       "icon": "",
       "minecraftVersion": "1.21.11",
       "mainServer": true,
@@ -122,8 +122,8 @@
             "def": true
           },
           "artifact": {
-            "size": 53565781,
-            "MD5": "c4407bc7e380cf3c26f180c5a72e8ce5",
+            "size": 79289147,
+            "MD5": "61997bd3b443b172c1b2b8119136a406",
             "url": "https://github.com/ekrznf/ekrznf.github.io/releases/download/mods-latest/animetail-0.1.0.jar"
           }
         },
